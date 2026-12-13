@@ -4,8 +4,6 @@ We appreciate your interest in our project. If you have any questions, suggestio
 
 ## Creator
 
-[![LinkedIn: TMHSDigital](https://img.shields.io/badge/-TMHSDigital-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://github.com/TMHSDigital)](https://github.com/TMHSDigital)
-[![Instagram: TMHSDigital](https://img.shields.io/badge/-TMHSDigital-purple?style=for-the-badge&logo=instagram&logoColor=white&link=https://github.com/TMHSDigital)](https://github.com/TMHSDigital)
 
 ## Repository Owner
 
